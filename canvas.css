@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  background: #fd7404;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+#titulo {
+  font-size: 3vw;
+}
+
+#score {
+  font-size: 2vw;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+}
